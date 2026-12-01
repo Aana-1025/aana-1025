@@ -66,7 +66,7 @@ I build projects in backend engineering, search, and databases. I’m interested
 
 <p>Technologies used across my projects:</p>
 <p>
-  <img src="https://raw.githubusercontent.com/Aana-1025/aana-1025/main/assets/toolbox.svg" alt="Java · Python · JavaScript · Spring Boot · FastAPI · PostgreSQL · Redis · React · Git · Docker Compose · GitHub Actions · GHCR · Trivy · Terraform · AWS · Kubernetes · Helm · Argo CD · Prometheus · Grafana" width="760" />
+  <img src="https://raw.githubusercontent.com/Aana-1025/aana-1025/main/assets/toolbox.svg" alt="Java · Python · JavaScript · Spring Boot · FastAPI · PostgreSQL · Redis · React · Git · Docker Compose · Node.js · Express · SQLite · PDF.js · Vite · GitHub Actions · GHCR · Trivy · Terraform · AWS · Kubernetes · Helm · Argo CD · Prometheus · Grafana" width="760" />
 </p>
 
 ## ✦ What I'm learning next
